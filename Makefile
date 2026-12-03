@@ -126,3 +126,7 @@ release-minor:
 
 release-major:
 	vership bump major
+
+.PHONY: prepare-dependency-ci
+prepare-dependency-ci:
+	pipx install --force uv==0.12.5
