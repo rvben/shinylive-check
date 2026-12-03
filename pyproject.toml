@@ -29,7 +29,7 @@ classifiers = [
 ]
 # The floor is what `make check-floor` installs and tests.
 dependencies = [
-  "playwright>=1.48",
+  "playwright>=1.65",
 ]
 
 [project.scripts]
@@ -44,8 +44,8 @@ Issues     = "https://github.com/rvben/shinylive-check/issues"
 [dependency-groups]
 dev = [
   "pytest>=8",
-  "ruff>=0.6",
-  "pyright>=1.1.380",
+  "ruff>=0.17",
+  "pyright>=1.1.414",
 ]
 
 # uv's default cache keys for a local build are the metadata files only, so a source-only
