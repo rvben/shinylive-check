@@ -29,7 +29,7 @@ classifiers = [
 ]
 # The floor is what `make check-floor` installs and tests.
 dependencies = [
-  "playwright>=1.65",
+  "playwright>=1.66",
 ]
 
 [project.scripts]
